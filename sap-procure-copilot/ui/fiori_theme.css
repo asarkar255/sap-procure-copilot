@@ -1,0 +1,27 @@
+
+/* Fiori-like neutral background */
+.stApp { background-color: #f7f7f7; }
+
+/* Card container */
+.fiori-card {
+  background: #ffffff; border-radius: 8px; border: 1px solid #e0e0e0;
+  padding: 16px 18px; box-shadow: 0 1px 2px rgba(0,0,0,0.06); margin-bottom: 14px;
+}
+
+/* Card title */
+.fiori-card h3, .fiori-card h4 { margin: 0 0 8px 0; font-weight: 600; color: #0a6ed1; }
+
+/* KPI number */
+.kpi-value { font-size: 28px; font-weight: 700; color: #0854a0; }
+
+/* Secondary text */
+.subtle { color: #6b6f76; font-size: 13px; }
+
+/* Section header divider */
+.section-title {
+  font-size: 15px; font-weight: 700; color: #2f3c4b;
+  padding-top: 6px; border-top: 1px solid #e6e6e6; margin-top: 8px;
+}
+
+/* JSON panel */
+pre.fiori-json { background: #fbfcfe; border: 1px solid #e6eef7; border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 13px; }
